@@ -1,0 +1,21 @@
+{
+  "repo": "subnautica-2-trainer-windows-full-setup",
+  "product": "Subnautica 2 Trainer Windows Full",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://mylunora.art",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "subnautica-2-trainer",
+    "subnautica-2-trainer-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "mylunora.art",
+  "product_title": "Subnautica 2 Trainer Windows Full Setup"
+}
